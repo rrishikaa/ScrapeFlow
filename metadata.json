@@ -1,0 +1,5 @@
+{
+  "name": "ScrapeFlow AI",
+  "description": "A full-stack architecture simulation using Gemini to scrape and analyze websites via a background job queue interface.",
+  "requestFramePermissions": []
+}
